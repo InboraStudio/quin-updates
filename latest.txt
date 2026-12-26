@@ -1,0 +1,12 @@
+quin-sig 1 73dc3dc909d547dc 6136b7a461dc5f1d9d8d90aed195536f1161e27147af77fa48e1ad1306fe4bb4a32f27239e3aa4476adcd97fce1a93424b51e8e717a20a6b9073d5dea6ee540e
+quin-system-update 1
+build=517118
+version=Alpha 2.14
+date=2026-12-26
+title=Smoother side by side windows
+note=Dragging the line between two snapped windows is smooth now, and each window shows a soft blur with its app's icon until you let go.
+note=Fixed: windows were drawn slanted and broken while that line was dragged.
+note=Fixed: maximizing a snapped window could leave it behind the window beside it. The one you click now comes to the front.
+note=Fixed: sometimes an app kept its old layout after its window changed size.
+manifest=e3b320d8220417015ae4e6fd790602b82baccdbdc21c7a8e0a2f43732074081c
+manifest_size=405405
