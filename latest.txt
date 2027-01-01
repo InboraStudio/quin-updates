@@ -1,0 +1,20 @@
+quin-sig 1 73dc3dc909d547dc 7c1b633d7c1ff87e3726a58a4b6c7615c5fe718d56b492d95d3312d52be534318037bb294a33acc444a7fc6cc99bbc537150ac55f43beaac8bb8f94d1ff9050b
+quin-system-update 1
+build=527017
+version=Alpha 2.21
+date=2027-01-01
+title=Private home folders, app folders and a bigger .qid
+note=Every account has a home folder of its own. Installed apps and themes are still shared.
+note=User Manager can block websites for an account, and accounts can be renamed.
+note=Drag one app onto another in the launcher to make a folder. Folders open where they stand.
+note=Light and dark switch at once, with a soft circle that grows from your click.
+note=Cut, copy and paste work the same in Files and on the desktop. Ctrl and the wheel change the size of files and pictures.
+note=Live wallpapers play whole, up to 4K. Settings > Wallpaper can show the pictures of any folder.
+note=On the lock screen, the theme and the account are round buttons that slide open.
+note=In Terminal, commands for administrators start with admin. The old word sudo still works.
+note=.qid has C++ style, match, canvas, filters, keyframes, short forms and C++ or Rust backends. The four themes are rewritten.
+note=Better on real computers: faster drawing, USB keyboards and disks with partitions.
+manifest=ed0be6163c599546db3b60f77b7792fe469614b6e97b2ebe93a6b1678776ae00
+manifest_size=351493
+banner=a4bd81db4b3ccd406eed938816644d2c4d47f5004da0d01e49dd7675cb3fd514
+banner_size=519807
